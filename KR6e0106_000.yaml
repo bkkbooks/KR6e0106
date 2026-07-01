@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6e0106/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴原人論發微錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1031.xml
+    old_id: X58n1031
+hash: sha256:2d74d2e6341811e587168feec5f4ea893fb9b64bbf65ae307b353776c4f0ab4a

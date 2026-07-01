@@ -1,0 +1,62 @@
+canonical_identifier: bkk:krp/KR6e0106/X/v1
+canonical_location: https://kanripo.org/bkk/KR6e0106/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 華嚴原人論發微錄
+  identifiers:
+    krp: KR6e0106
+    cbeta: X58n1031
+    cbeta_old_id: X58n1031
+    authorityid: CA0001464
+    json_key: X1031
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X58/X58n1031.xml
+    old_id: X58n1031
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6e0106_000-X.yaml, hash: 'sha256:2d74d2e6341811e587168feec5f4ea893fb9b64bbf65ae307b353776c4f0ab4a'}
+  - {seq: 1, filename: KR6e0106_001-X.yaml, hash: 'sha256:5ba43437e06675da53560eff3c5af7c8cca60d58c55c34b395361830de52902f'}
+  - {seq: 2, filename: KR6e0106_002-X.yaml, hash: 'sha256:39d9ac44354b719f2fd50dc99927e359d0df0bedfa51c130f58958ae86f8195b'}
+  - {seq: 3, filename: KR6e0106_003-X.yaml, hash: 'sha256:5145e75782809fd54a08c750e373d26e60580be5a91a42c6f4d3e6802a539afc'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6e0106_000-X.markers.yaml, hash: 'sha256:0e6700c505a0af1816e641b9d355bb8534026fef51cb47b6e42fc73924deff1d'}
+  - {seq: 1, role: markers, filename: assets/KR6e0106_001-X.markers.yaml, hash: 'sha256:f65b4bdc9529d547fb061814561ae1f720086a314b730c18853d14ae4367fcde'}
+  - {seq: 2, role: markers, filename: assets/KR6e0106_002-X.markers.yaml, hash: 'sha256:e9a0ac424e1e5c4b85ea2435c067dd45f8252f674ed3ad69cbbc9c1ce7e8cae6'}
+  - {seq: 3, role: markers, filename: assets/KR6e0106_003-X.markers.yaml, hash: 'sha256:c27d54e865fcb93620a8be421d393fbe027ec8cc3e7d9934e60bb33307128c3b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6e0106_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 9391
+  label: 原人論發微錄并序
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6e0106_X_002-juan-start
+    span:
+    - body
+    - 0
+    - 7252
+  label: 原人論發微錄第二
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6e0106_X_003-juan-start
+    span:
+    - body
+    - 0
+    - 5499
+  label: 原人論發微錄第三
+  type: juan
+  level: 1
+hash: sha256:95f0bc44e847dd854d11a6ba2ebdbce95da3e68d121dd19196abacb593129e3a
